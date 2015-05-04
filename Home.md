@@ -13,3 +13,8 @@
 
 > Consumed 3G memory
 
+> ![connection count](https://github.com/before30/files/blob/master/2015-05-04/connection.png?raw=true)
+
+> ![memory usage](https://github.com/before30/files/blob/master/2015-05-04/memory.png?raw=true)
+
+> ![summary](https://github.com/before30/files/blob/master/2015-05-04/cpu.png?raw=true)
